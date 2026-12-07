@@ -2,8 +2,8 @@
 set -euo pipefail
 
 NO_COLOR=1 mise run --no-deps --output keep-order ci 2>&1 | awk '
-  BEGIN { count = split("check lint audit dedupe build", tasks, " ") }
-  /^\[(check|lint|audit|dedupe|build)\]/ {
+  BEGIN { count = split("check lint audit dedupe actions-lock-check build", tasks, " ") }
+  /^\[(check|lint|audit|dedupe|actions-lock-check|build)\]/ {
     task = substr($1, 2, length($1) - 2)
     logs[task] = logs[task] $0 "\n"
     next

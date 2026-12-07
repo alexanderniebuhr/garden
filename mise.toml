@@ -53,6 +53,10 @@ run = "aube audit --audit-level high"
 description = "Check for redundant dependency resolutions"
 run = "aube dedupe --check"
 
+[tasks."actions-lock-check"]
+description = "Verify actions.lock matches workflow action references"
+run = "bash .github/scripts/check-actions-lock.sh"
+
 [tasks.build]
 description = "Build the Cloudflare Worker and static assets"
 run = 'aube exec --no-install cf build --mode "${GARDEN_CF_MODE:-production}"'
@@ -100,7 +104,7 @@ run = 'aube exec --no-install cf deploy --mode "${GARDEN_CF_MODE:-production}"'
 
 [tasks.ci]
 description = "Run checks in parallel, then build the Cloudflare Worker"
-depends = ["check", "lint", "audit", "dedupe"]
+depends = ["check", "lint", "audit", "dedupe", "actions-lock-check"]
 run = [{ task = "build" }]
 
 [daemons.astro]
