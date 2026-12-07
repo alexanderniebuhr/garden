@@ -43,7 +43,9 @@
 				"noNoninteractiveElementInteractions": "error"
 			},
 			"nursery": {
+				"noArrayDelete": "error",
 				"noBufferConstructor": "error",
+				"noCollectionBracketAccess": "error",
 				"noLateCurrentTargetAccess": "error",
 				"noMisplacedListElements": "error",
 				"noMisusedSpread": "error",
