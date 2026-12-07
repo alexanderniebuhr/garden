@@ -1,5 +1,5 @@
-amends "package://github.com/jdx/hk/releases/download/v2.13.0/hk@2.13.0#/Config.pkl"
-import "package://github.com/jdx/hk/releases/download/v2.13.0/hk@2.13.0#/Builtins.pkl"
+amends "hk:/Config.pkl"
+import "hk:/Builtins.pkl"
 
 local biome_flags = "--no-errors-on-unmatched --files-ignore-unknown=true --colors=off"
 
@@ -48,6 +48,7 @@ hooks {
     }
     ["pre-push"] {
         steps {
+            ["gitleaks"] = (Builtins.gitleaks) { scan = "commits" }
             ["type-check"] = new Step {
                 check = "mise run check"
             }
