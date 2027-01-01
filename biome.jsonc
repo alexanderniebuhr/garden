@@ -46,10 +46,13 @@
 				"noArrayDelete": "error",
 				"noBufferConstructor": "error",
 				"noCollectionBracketAccess": "error",
+				"noDuplicateLogicalOperands": "error",
 				"noLateCurrentTargetAccess": "error",
 				"noMisplacedListElements": "error",
 				"noMisusedSpread": "error",
-				"noNonScalableViewport": "error"
+				"noNonScalableViewport": "error",
+				"noUnknownAtRuleDescriptor": "error",
+				"useSvgViewBox": "error"
 			}
 		},
 		"domains": {
