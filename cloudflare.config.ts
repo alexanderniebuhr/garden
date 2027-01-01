@@ -4,11 +4,8 @@ export default defineConfig({
 	accountId: "1dc7f5dfd6f1830ea5b903d051c6d624",
 	worker: {
 		name: "alexanderniebuhr-garden",
-		compatibilityDate: "2026-11-17", // supported by both the cf CLI and Astro adapter runtimes
-		compatibilityFlags: [
-			"global_fetch_strictly_public",
-			"temporal", // default from 2026-12-01; drop once compatibilityDate reaches it
-		],
+		compatibilityDate: "2026-12-17", // supported by both the cf CLI and Astro adapter runtimes
+		compatibilityFlags: ["global_fetch_strictly_public"],
 		entrypoint: "./src/worker.ts",
 		workersDev: false,
 		previewUrls: false, // Previews are served on preview.alexanderniebuhr.garden instead of workers.dev
