@@ -6,19 +6,19 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
-        - 'jdx/mise-action@3277a0f272901982804abc53abd93520db809be4'
+        - 'jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59'
     '.github/workflows/dependency-report.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
-        - 'jdx/mise-action@3277a0f272901982804abc53abd93520db809be4'
+        - 'jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59'
     '.github/workflows/deploy.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9'
-        - 'jdx/mise-action@3277a0f272901982804abc53abd93520db809be4'
+        - 'jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59'
     '.github/workflows/workflow-lint.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'jdx/arbitre@7a7f6425ae6be844ae1f26b08d837b41a190ba15'
-        - 'jdx/mise-action@3277a0f272901982804abc53abd93520db809be4'
+        - 'jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
@@ -42,8 +42,8 @@ dependencies:
         repo_id: 1404951382
         uses:
             - 'github/codeql-action@536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
-    'jdx/mise-action@3277a0f272901982804abc53abd93520db809be4':
-        ref: 'v5.4.0'
-        commit: 'sha1-3277a0f272901982804abc53abd93520db809be4'
+    'jdx/mise-action@186c1e6956aee58542de6e7351b962c1cfdb5f59':
+        ref: 'v5.9.0'
+        commit: 'sha1-186c1e6956aee58542de6e7351b962c1cfdb5f59'
         owner_id: 216188
         repo_id: 738284564
