@@ -14,16 +14,16 @@ Review any generated overrides and lockfile changes. For a temporary upstream fi
 
 ## GitHub Actions
 
-CI lints the complete workflow set with jactionlint's `pedantic` profile and treats warnings as failures. To review workflow edits locally:
+CI lints the complete workflow set with arbitre's `pedantic` profile and treats warnings as failures. To review workflow edits locally:
 
 ```zsh
-mise exec -- jactionlint --no-online --strict-exit --min-severity warn
-mise exec -- jactionlint --no-online --diff
-mise exec -- jactionlint update --diff
-mise exec -- jactionlint run --container=ubuntu:26.04 --dry-run --event pull_request --job check ci
+mise exec -- arbitre --no-online --strict-exit --min-severity warn
+mise exec -- arbitre --no-online --diff
+mise exec -- arbitre update --diff
+mise exec -- arbitre run --container=ubuntu:26.04 --dry-run --event pull_request --job check ci
 ```
 
-Apply only reviewed fixes and dependency updates. Keep each action pinned to a full SHA with a version comment. Run `gh actions-lock --no-narrow` after changing workflow dependencies and `gh actions-lock --verify-local` to check coverage. `jactionlint --suggest-timeouts` needs access to successful GitHub Actions runs and enough samples for each job.
+Apply only reviewed fixes and dependency updates. Keep each action pinned to a full SHA with a version comment. Run `gh actions-lock --no-narrow` after changing workflow dependencies and `gh actions-lock --verify-local` to check coverage. `arbitre --suggest-timeouts` needs access to successful GitHub Actions runs and enough samples for each job.
 
 The workflow lint job annotates pull requests. To enable its separate SARIF upload on production runs, set the repository variable `ENABLE_CODE_SCANNING` to `true` once GitHub code scanning is available.
 

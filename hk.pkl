@@ -15,9 +15,9 @@ steps {
         check = "node_modules/.bin/biome ci . --colors=off --reporter=sarif"
         diagnostic_format = "sarif"
     }
-    ["jactionlint"] = (Builtins.jactionlint) {
-        check = "jactionlint --no-online --strict-exit --min-severity warn --format sarif {{files}}"
-        fix = "jactionlint --no-online --fix {{files}}"
+    ["arbitre"] = (Builtins.arbitre) {
+        check = "arbitre --no-online --strict-exit --min-severity warn --format sarif {{files}}"
+        fix = "arbitre --no-online --fix {{files}}"
         diagnostic_format = "sarif"
     }
     ["markdown"] = (Builtins.rumdl) {

@@ -18,10 +18,10 @@ jobs:
       - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
         with:
           version: "2026.12.4"
-          install_args: --locked packslip:github.com/jdx/jactionlint aqua:koalaman/shellcheck
-      - uses: jdx/jactionlint@78d575f30adb2ba976bff105df28d1c152f2b14e # v2.7.1
+          install_args: --locked packslip:github.com/jdx/arbitre aqua:koalaman/shellcheck
+      - uses: jdx/arbitre@7a7f6425ae6be844ae1f26b08d837b41a190ba15 # v3.3.0
         with:
-          executable: jactionlint
+          executable: arbitre
           annotations: true
           min-severity: warn
           strict-exit: true
@@ -42,9 +42,9 @@ jobs:
       - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
         with:
           version: "2026.12.4"
-          install_args: --locked packslip:github.com/jdx/jactionlint aqua:koalaman/shellcheck
-      - uses: jdx/jactionlint@78d575f30adb2ba976bff105df28d1c152f2b14e # v2.7.1
+          install_args: --locked packslip:github.com/jdx/arbitre aqua:koalaman/shellcheck
+      - uses: jdx/arbitre@7a7f6425ae6be844ae1f26b08d837b41a190ba15 # v3.3.0
         with:
-          executable: jactionlint
+          executable: arbitre
           advanced-security: true
           online: true

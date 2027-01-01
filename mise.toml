@@ -2,7 +2,7 @@
 node = "26.15.1"
 "packslip:github.com/aubepkg/aube" = "2.14.0"
 "packslip:github.com/jdx/hk" = "2.19.0"
-"packslip:github.com/jdx/jactionlint" = "2.7.1"
+"packslip:github.com/jdx/arbitre" = "3.3.0"
 "aqua:koalaman/shellcheck" = "0.12.0"
 "packslip:github.com/jdx/fnox" = "1.51.0"
 "packslip:github.com/jdx/pitchfork" = "2.37.0"
@@ -39,7 +39,7 @@ run = '''
 if [ "${GITHUB_ACTIONS:-}" = true ]; then
   reports="$RUNNER_TEMP/garden-hk"
   mkdir -p "$reports" || exit 1
-  hk check --all --profile ci --no-fail-fast --skip-step jactionlint --sarif "$reports/hk.sarif" --junit-xml "$reports/hk.xml"
+  hk check --all --profile ci --no-fail-fast --skip-step arbitre --sarif "$reports/hk.sarif" --junit-xml "$reports/hk.xml"
 else
   hk check --all --no-fail-fast
 fi
