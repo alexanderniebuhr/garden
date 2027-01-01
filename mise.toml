@@ -37,9 +37,7 @@ run = "aubr --no-install check"
 description = "Check code and project files with hk"
 run = '''
 if [ "${GITHUB_ACTIONS:-}" = true ]; then
-  reports="$RUNNER_TEMP/garden-hk"
-  mkdir -p "$reports" || exit 1
-  hk check --all --profile ci --no-fail-fast --skip-step arbitre --sarif "$reports/hk.sarif" --junit-xml "$reports/hk.xml"
+  hk check --all --profile ci --no-fail-fast --skip-step arbitre
 else
   hk check --all --no-fail-fast
 fi
