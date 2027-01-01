@@ -1,5 +1,5 @@
 [tools]
-node = "26.14.0"
+node = "26.15.1"
 "packslip:github.com/aubepkg/aube" = "2.11.3"
 "packslip:github.com/jdx/hk" = "2.15.0"
 "packslip:github.com/jdx/jactionlint" = "2.7.1"
