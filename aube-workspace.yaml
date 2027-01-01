@@ -9,4 +9,5 @@ minimumReleaseAgeExclude:
   - typescript@>=7.1.0-dev.0 <7.1.0-dev.zzz
 
 overrides:
-  ws: ">=8.23.0"
+  domutils: ">=4.1.0"
+  ws: ">=8.23.4"
