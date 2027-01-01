@@ -5,7 +5,6 @@ node = "26.15.1"
 "packslip:github.com/jdx/arbitre" = "3.3.0"
 "aqua:koalaman/shellcheck" = "0.12.0"
 "packslip:github.com/jdx/fnox" = "1.59.0"
-"packslip:github.com/jdx/pitchfork" = "2.37.0"
 "aqua:rvben/rumdl" = "0.5.0"
 "aqua:gitleaks/gitleaks" = "8.30.1"
 
@@ -104,11 +103,6 @@ run = 'aube exec --no-install cf deploy --mode "${GARDEN_CF_MODE:-production}"'
 description = "Run checks in parallel, then build the Cloudflare Worker"
 depends = ["check", "lint", "audit", "dedupe", "actions-lock-check"]
 run = [{ task = "build" }]
-
-[daemons.astro]
-run = 'exec env ASTRO_DEV_BACKGROUND=0 aubr --no-install dev --host 127.0.0.1 --port "$ASTRO_PORT"'
-port = { auto = true, base = 4321 }
-ready_cmd = 'curl -fsS "http://127.0.0.1:$ASTRO_PORT/" >/dev/null'
 
 [settings]
 experimental = true

@@ -44,7 +44,7 @@ mise run preview
 
 Mise installs JavaScript dependencies when the manifests change or the local binaries are missing. Use `mise deps --list` to inspect the provider and `.env.local` for per-machine settings. Use `mise run build:timings` to profile Astro or `mise run build:cached` to reuse a local production build when its inputs are unchanged. CI always builds fresh.
 
-An alternative to foreground `mise run dev` is `mise daemons start astro`. Use `mise daemons urls` for the worktree's URL and `mise daemons stop astro` to stop it. Astro also supports `mise exec -- aube exec --no-install astro dev --background` and `mise exec -- aube exec --no-install astro preview --background` after an Astro build. Use the corresponding `stop` subcommand to shut those servers down.
+To run a server in the background, use `mise exec -- aube exec --no-install astro dev --background`, or `mise exec -- aube exec --no-install astro preview --background` after an Astro build. Use the corresponding `stop` subcommand to shut those servers down.
 
 Use `mise run build:csp` to build the opt-in Astro content security policy trial, then run `mise exec -- aube exec --no-install astro preview` to inspect that build. The normal build leaves the trial disabled.
 
