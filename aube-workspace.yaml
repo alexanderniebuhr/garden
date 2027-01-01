@@ -5,8 +5,6 @@ allowBuilds:
 
 paranoid: true
 minimumReleaseAge: 1440
-minimumReleaseAgeExclude:
-  - typescript@>=7.1.0-dev.0 <7.1.0-dev.zzz
 
 overrides:
   domutils: ">=4.1.0"

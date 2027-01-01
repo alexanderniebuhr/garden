@@ -10,7 +10,7 @@ aube audit --audit-level high --fix --interactive
 aube dedupe --check
 ```
 
-Review any generated overrides and lockfile changes. For a temporary upstream fix, use `aube patch <package>@<version>` and `aube patch-commit <directory>` and commit the patch with the lockfile. Aube's `paranoid` bundle enforces the build allowlist, jailed scripts, integrity checks, and a 24-hour release cooldown. The TypeScript 7.1 development series has a narrowly scoped age exemption for its nightlies.
+Review any generated overrides and lockfile changes. For a temporary upstream fix, use `aube patch <package>@<version>` and `aube patch-commit <directory>` and commit the patch with the lockfile. Aube's `paranoid` bundle enforces the build allowlist, jailed scripts, integrity checks, and a 24-hour release cooldown.
 
 ## GitHub Actions
 
