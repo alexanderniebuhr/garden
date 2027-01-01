@@ -30,7 +30,7 @@
 		"@expressive-code/plugin-collapsible-sections": "0.44.4",
 		"astro": "7.5.5",
 		"astro-expressive-code": "0.44.4",
-		"browserslist": "4.29.6",
+		"browserslist": "4.30.0",
 		"d3": "7.9.2",
 		"lightningcss": "1.33.0",
 		"pixi.js": "8.24.0"
