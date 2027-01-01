@@ -43,8 +43,8 @@ importers:
         specifier: 1.33.0
         version: 1.33.0
       pixi.js:
-        specifier: 8.23.0
-        version: 8.23.0
+        specifier: 8.24.0
+        version: 8.24.0
     devDependencies:
       '@astrojs/ts-content-mapper':
         specifier: 0.2.1
@@ -2033,8 +2033,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  pixi.js@8.23.0:
-    resolution: {integrity: sha512-RkWSwo+mAR0d7MKnJ20IjKkWGPdFh1C0adBRYYLa+SGdxTfbrr6RnQyZZRwjBaG/bDAIQqgBcTBbiNsN6iKFVQ==}
+  pixi.js@8.24.0:
+    resolution: {integrity: sha512-7RiwAqZAtePa9t52rQkeP/thD6uvfo+mN3/ysJAdTvfYmYhB9Oe7DtDrQ0CZrM03j4dVUC5UbI2VBtGFY1potw==}
 
   postcss-nested@7.0.2:
     resolution: {integrity: sha512-5osppouFc0VR9/VYzYxO03VaDa3e8F23Kfd6/9qcZTUI8P58GIYlArOET2Wq0ywSl2o2PjELhYOFI4W7l5QHKw==}
@@ -4243,7 +4243,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  pixi.js@8.23.0:
+  pixi.js@8.24.0:
     dependencies:
       '@types/earcut': 3.2.4
       '@webgpu/types': 0.1.74

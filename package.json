@@ -33,7 +33,7 @@
 		"browserslist": "4.29.6",
 		"d3": "7.9.2",
 		"lightningcss": "1.33.0",
-		"pixi.js": "8.23.0"
+		"pixi.js": "8.24.0"
 	},
 	"browserslist": [
 		"> 0.5%",
