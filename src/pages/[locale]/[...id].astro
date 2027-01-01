@@ -14,9 +14,7 @@ export const getStaticPaths = (async () => {
 		const [locale, ...segments] = id.split("/");
 		if (!locale) continue;
 		const path = segments.join("/");
-		const locales = localesByPath.get(path) ?? [];
-		locales.push(locale);
-		localesByPath.set(path, locales);
+		localesByPath.getOrInsert(path, []).push(locale);
 	}
 	return posts.map((post) => {
 		const relatedPosts = post.data.related.map(({ id }) => {
