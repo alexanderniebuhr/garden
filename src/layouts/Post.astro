@@ -3,11 +3,11 @@ import type { CollectionEntry } from "astro:content";
 import { getImage } from "astro:assets";
 import { getAbsoluteLocaleUrl } from "astro:i18n";
 import cssesc from "cssesc";
-import Developing from "../components/icons/Developing.astro";
-import Experimental from "../components/icons/Experimental.astro";
-import Final from "../components/icons/Final.astro";
-import Sharing from "../components/icons/Sharing.astro";
-import Understanding from "../components/icons/Understanding.astro";
+import Building from "../assets/states/building.svg";
+import Experimental from "../assets/states/experimental.svg";
+import Final from "../assets/states/final.svg";
+import Idea from "../assets/states/idea.svg";
+import Sharing from "../assets/states/sharing.svg";
 import PostCover from "../components/PostCover.astro";
 import { getPostUrl } from "../posts";
 import { POST_STATES, type PostState, STATE_META } from "../states";
@@ -50,8 +50,8 @@ const ogImageUrl = new URL(ogCover.src, Astro.site);
 
 const stageIcons: Record<PostState, typeof Experimental> = {
 	experimental: Experimental,
-	building: Developing,
-	idea: Understanding,
+	building: Building,
+	idea: Idea,
 	sharing: Sharing,
 	final: Final,
 };
@@ -142,7 +142,6 @@ const titleTransitionName = cssesc(`post-title-${postId}`, {
 									type="button"
 								>
 									<Icon
-										type="multi"
 										width="2rem"
 										height="2rem"
 										aria-hidden="true"

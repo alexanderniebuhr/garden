@@ -162,8 +162,20 @@ const legendItems = POST_STATES.map((key) => ({
 				Graphics,
 				Text,
 			} from "pixi.js";
-			import { STATE_ICON_SVGS } from "../../state-icons";
+			import buildingIcon from "../../assets/states/building.svg?raw";
+			import experimentalIcon from "../../assets/states/experimental.svg?raw";
+			import finalIcon from "../../assets/states/final.svg?raw";
+			import ideaIcon from "../../assets/states/idea.svg?raw";
+			import sharingIcon from "../../assets/states/sharing.svg?raw";
 			import { type PostState, STATE_META } from "../../states";
+
+			const STATE_ICON_SVGS: Record<PostState, string> = {
+				experimental: experimentalIcon,
+				building: buildingIcon,
+				idea: ideaIcon,
+				sharing: sharingIcon,
+				final: finalIcon,
+			};
 
 			(async () => {
 				interface GraphNode extends SimulationNodeDatum {
